@@ -34,7 +34,7 @@ intervals, across models and framings.
 |---|---|---|
 | IHEval (arXiv 2502.08745) | System vs user vs tool conflicts, 9 tasks | Single agent, no delegation |
 | Control Illusion (arXiv 2502.15851) | System/user separation fails as a hierarchy | Single agent, constraint conflicts |
-| ManyIH-Bench (arXiv 2604.09443) | Up to 12 explicit privilege tiers, 853 agentic tasks | All conflicts in one message, privilege is tagged explicitly |
+| ManyIH-Bench (arXiv 2604.09443) | Up to 12 explicit privilege tiers, 853 agentic tasks | Privilege is set by explicit tags, all-or-nothing scoring |
 | Position, Role or Label? (arXiv 2610.33201) | 1.9M replies on which seat wins: position, role, label | Open-weight models only, one-line synthetic constraints, no delegation, no competing tasks |
 | MAST (arXiv 2503.13657) | Taxonomy of multi-agent failures, includes "task derailment" | Descriptive, from traces. No controlled manipulation |
 | RI-Bench (arXiv 2611.27139) | Senior agents consuming subordinate reports | The opposite direction: does not test workers |
